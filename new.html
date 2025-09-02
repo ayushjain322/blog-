@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blog Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to My first blog</h1>
+    </header>
+    <nav>
+        <a href="#home"><i class="fas fa-home"></i> Home</a>
+        <a href="#tech-news"><i class="fas fa-microchip"></i> Tech News</a>
+        <a href="#tutorials"><i class="fas fa-code"></i> Tutorials</a>
+        <a href="#reviews"><i class="fas fa-star"></i> Reviews</a>
+        <a href="#sports"><i class="fas fa-football"></i> Sports</a>
+        <a href="#contact" class="featured"><i class="fas fa-envelope"></i> Contact</a>
+    </nav>
+    <main>
+        <section class="home-section" id="home">
+            <h2>Discover, Learn, and Grow</h2>
+            <p>
+                Welcome to your one-stop destination for the latest in technology, hands-on tutorials, and honest reviews. Whether you're a tech enthusiast, a budding developer, or just curious, there's something here for everyone!
+            </p>
+            <div class="home-btns">
+                <a href="#tech-news"><i class="fas fa-microchip"></i> Tech News</a>
+                <a href="#tutorials"><i class="fas fa-code"></i> Tutorials</a>
+                <a href="#reviews"><i class="fas fa-star"></i> Reviews</a>
+                <a href="#sports"><i class="fas fa-football"></i> Sports</a>
+            </div>
+        </section>
+        <div class="blog-posts-flex">
+            <div class="blog-post" id="tech-news">
+                <h2>Section 1: Tech News</h2>
+                <img src="https://miro.medium.com/1*vuJHrhjlkx5H9XxB4zcwtA.jpeg" alt="Tech News" class="float-left" />
+                <p>Stay updated with the latest technology trends and news from around the world.</p>
+            </div>
+            <div class="blog-post" id="tutorials">
+                <h2>Section 2: Tutorials</h2>
+                <img src="https://img.freepik.com/free-photo/gray-laptop-simple-wooden-desk_23-2148267466.jpg?semt=ais_hybrid&w=740&q=80" alt="Tutorials" class="float-right" />
+                <p>Find step-by-step guides and tutorials on web development, programming, and more.</p>
+            </div>
+            <div class="blog-post" id="reviews">
+                <h2>Section 3: Reviews</h2>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST2Te5FRnZ34pVUTCt9GhBzyqxyMkLKDM74Q&s" alt="Reviews" class="float-left" />
+                <p>Read honest reviews of the latest gadgets, software, and online tools.</p>
+            </div>
+              <div class="blog-post" id="Sports">
+                <h2>Section 4: Sports</h2>
+                <img src="https://rockytopsportsworld.com/wp-content/uploads/2019/07/sports-balls.jpg" alt="Tutorials" class="float-right" />
+                <p>Find latest news about sports and more.</p>
+            </div>
+        </div>
+        <section class="blog-post" id="contact">
+            <h2>Contact Us</h2>
+            <p>Have questions, suggestions, or want to collaborate? Reach out to us!</p>
+            <form class="contact-form">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+                <button type="submit"><i class="fas fa-paper-plane"></i> Send Message</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-about">
+                <h3>About My Blog</h3>
+                <p>
+                    My Blog Website brings you the latest in tech, insightful tutorials, and honest reviews. Our mission is to empower readers to stay informed and grow their skills in the digital world.
+                </p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#tech-news">Tech News</a></li>
+                    <li><a href="#tutorials">Tutorials</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#sports">Sports</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p>Email: <a href="mailto:info@myblogwebsite.com">info@myblogwebsite.com</a></p>
+                <p>Twitter: <a href="https://twitter.com/" target="_blank">@myblogwebsite</a></p>
+                <div class="footer-social">
+                    <a href="https://twitter.com/" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://facebook.com/" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://instagram.com/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://github.com/" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 My Blog Website. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>
